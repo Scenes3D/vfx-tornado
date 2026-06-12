@@ -1,3 +1,5 @@
+<img src="img/preview.jpg" alt="Tornado VFX Preview" width="100%" />
+
 # Three.js TSL
 
 ## Setup
